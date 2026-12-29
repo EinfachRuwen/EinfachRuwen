@@ -49,25 +49,6 @@ Andere schreiben deinen KI-Agenten, ohne dass du API-Keys teilst. Webhooks, E-Ma
 | [**song.link**](https://github.com/EinfachRuwen/song.link) | Ein Song-Link rein, alle Streamingdienste raus. |
 | [**iPhone user or not?**](https://github.com/EinfachRuwen/iPhone-User-or-Not) | Ein Ratespiel mit Twitter-Profilen. |
 
-## 🕹️ Back from Zero
-
-Sachen, die ich 2021 und 2022 mit 13 und 14 gebaut habe, wieder eingeschaltet: mit Original-Look, Original-Macken und endlich den Funktionen von den alten Ideenlisten. Mehr unter [bf0.by0.link](https://bf0.by0.link).
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/EinfachRuwen/ZeroBot"><img src="https://raw.githubusercontent.com/EinfachRuwen/ZeroBot/HEAD/media/ZeroBot%20-%20without%20Background%20(Custom).png" alt="" width="40" height="40" align="left"></a>
-<b><a href="https://github.com/EinfachRuwen/ZeroBot">ZeroBot</a></b> · <a href="https://zerobot.bf0.by0.link">öffnen</a><br>
-Mein Discord-Bot von 2021, jetzt im Browser spielbar.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/EinfachRuwen/Counter"><img src="https://raw.githubusercontent.com/EinfachRuwen/Counter/HEAD/web/icons/icon-192.png" alt="" width="40" height="40" align="left"></a>
-<b><a href="https://github.com/EinfachRuwen/Counter">Counter</a></b> · <a href="https://counter.bf0.by0.link">öffnen</a><br>
-Ein Klappzähler aus Sketchware, jetzt als Web-App.
-</td>
-</tr>
-</table>
-
 ## 🛠️ Womit ich arbeite
 
 TypeScript · JavaScript · Python · Node.js · React / Preact · Cloudflare Workers · Docker · SQLite
